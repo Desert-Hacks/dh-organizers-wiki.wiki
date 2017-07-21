@@ -1,8 +1,16 @@
 # Social Media/Digital Outreach
+- Social media accounts (Facebook, Twitter, Snapchat etc.)
+- Live updates (Slack, Twitter)
 
 # Registration 
+- Collecting attendee information -> Logistics
+- Managing registration
 
 # Campus Promotion
+- In-person promotion
+- Posters
 
 # Design
-hi i am xl orgeta
+- Design docs and assets
+- Website
+- hi i am xl orgeta
