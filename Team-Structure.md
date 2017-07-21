@@ -1,6 +1,7 @@
-Primary Director
-Logistics Director
-Sponsorship Director
-Outreach Director
+## Directors
+- Primary Director
+- Logistics Director
+- Sponsorship Director
+- Outreach Director
 
-Underlings
+## Underlings
