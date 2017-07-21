@@ -1,5 +1,6 @@
 # Sponsors and Mentors
 - Collecting sponsor/mentor information
+- Meeting sponsor needs
 - Scheduling mentor shifts
 - Arranging sponsor tables
 - Coordinating sponsor talks
@@ -14,6 +15,7 @@
 # Purchasing
 - Order sizes -> Sponsorship
 - Swag and meal decisions
+- Prize decisions
 
 # Day-of Logistics
 - Scheduling meals and activities
