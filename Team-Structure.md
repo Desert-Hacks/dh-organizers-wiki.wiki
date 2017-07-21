@@ -1,3 +1,6 @@
-cool kids
+Primary Director
+Logistics Director
+Sponsorship Director
+Outreach Director
 
-then uncool kids
+Underlings
