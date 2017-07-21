@@ -5,12 +5,10 @@
 - Arranging sponsor tables
 - Coordinating sponsor talks
 
-# Volunteers
+# Volunteers and Attendees
 - Collecting volunteer information
-- Scheduling volunteer shifts
-
-# Attendees
 - Managing attendee information
+- Scheduling volunteer shifts
 
 # Purchasing
 - Order sizes -> Sponsorship
