@@ -9,8 +9,7 @@
 - Scheduling volunteer shifts
 
 # Attendees
-- Collecting attendee information
-- Managing registration
+- Managing attendee information
 
 # Day-of Logistics
 - Scheduling meals and activities
