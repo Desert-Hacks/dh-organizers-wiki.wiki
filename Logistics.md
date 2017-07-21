@@ -11,6 +11,10 @@
 # Attendees
 - Managing attendee information
 
+# Purchasing
+- Order sizes -> Sponsorship
+- Swag and meal decisions
+
 # Day-of Logistics
 - Scheduling meals and activities
 - Organizing floor plan
