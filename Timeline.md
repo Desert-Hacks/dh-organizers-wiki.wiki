@@ -1,0 +1,7 @@
+- Establish date and venue
+- Develop sponsorship package and financial goals
+- Find sponsors and begin marketing
+- Begin planning even logistics and other preparations
+- Close registration and finalize numbers
+- Place orders, finalize attendee lists and schedule
+- Don't die
