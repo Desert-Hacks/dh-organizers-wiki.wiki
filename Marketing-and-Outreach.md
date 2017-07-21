@@ -1,6 +1,7 @@
 # Social Media/Digital Outreach
 - Social media accounts (Facebook, Twitter, Snapchat etc.)
 - Live updates (Slack, Twitter)
+- Mailing list
 
 # Registration 
 - Collecting attendee information -> Logistics
