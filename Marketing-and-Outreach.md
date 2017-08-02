@@ -14,4 +14,4 @@
 # Design
 - Design docs and assets
 - Website
-- hi i am xl orgeta
+- hi i am xl orgeta (lel)
